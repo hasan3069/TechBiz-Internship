@@ -377,3 +377,114 @@ Understanding these principles is important for further learning in cybersecurit
 
 - TryHackMe – Security Principles: https://tryhackme.com/room/securityprinciples
 - ISO/IEC 19249:2017 – Security techniques and architectural principles.
+
+
+---
+
+# Pentesting Fundamentals – TryHackMe
+
+## 15. Overview
+
+**Platform:** TryHackMe  
+**Room:** Pentesting Fundamentals  
+**Status:** Covered  
+**Room Link:** https://tryhackme.com/room/pentestingfundamentals
+
+### Objective
+
+This room introduces the purpose of penetration testing and the ethical responsibilities and methodologies followed during an authorised security assessment. It also explains different testing approaches and provides a practical penetration-testing exercise.
+
+## 16. What Is Penetration Testing?
+
+Penetration testing (pentesting) is an authorised attempt to assess the security of an organisation's systems, applications, or networks. A penetration tester uses techniques similar to those used by malicious attackers to identify weaknesses before they can be exploited.
+
+The purpose is to evaluate security controls, identify vulnerabilities, understand their potential impact, and help the organisation improve its defences.
+
+**Key point:** A penetration test must be performed with the system owner's permission and within an agreed scope.
+
+## 17. Penetration Testing Ethics
+
+Penetration testing is different from unauthorised hacking because it is conducted with permission and follows agreed rules.
+
+### Types of Hackers
+
+| Type | Description |
+|---|---|
+| White Hat | Uses security skills legally and with authorisation to identify and help fix weaknesses. |
+| Grey Hat | May identify or exploit weaknesses without consistently following legal or ethical requirements. |
+| Black Hat | Uses hacking skills for malicious or unauthorised purposes, such as stealing data or causing damage. |
+
+### Rules of Engagement (ROE)
+
+Rules of Engagement is a document agreed before a penetration test. It defines the conditions under which the assessment may take place.
+
+Its three main areas are:
+
+1. **Permission:** Provides explicit authorisation to conduct the assessment.
+2. **Test Scope:** Identifies the systems, applications, or other targets that are included.
+3. **Rules:** Defines permitted and prohibited testing techniques and any restrictions.
+
+ROE helps ensure that the assessment remains authorised, controlled, and within the agreed boundaries.
+
+## 18. Penetration Testing Methodologies
+
+A penetration-testing methodology provides an organised process for carrying out an assessment. The room introduces the following stages:
+
+| Stage | Description |
+|---|---|
+| Information Gathering | Collecting information about the target, including information that is publicly available. |
+| Enumeration / Scanning | Interacting with the target to identify systems, services, applications, and possible weaknesses. |
+| Exploitation | Attempting to use an identified vulnerability to demonstrate its impact. |
+| Privilege Escalation | Attempting to obtain a higher level of access after gaining an initial foothold. |
+| Post-Exploitation | Assessing what access provides, considering other reachable systems, gathering relevant evidence, and preparing to report findings. |
+
+### Methodology Frameworks
+
+The room introduces several frameworks used for different assessment needs:
+
+- **OSSTMM:** Open Source Security Testing Methodology Manual. It provides testing methodologies for areas such as telecommunications, wired networks, and wireless communications.
+- **OWASP:** Open Web Application Security Project. It provides guidance and resources focused on testing the security of web applications and services.
+- **NCSC Cyber Assessment Framework (CAF):** A framework for assessing the security and resilience of organisations providing important services. Its areas include data security, system security, identity and access control, resilience, monitoring, and response and recovery planning.
+
+Framework selection depends on the type of target and the purpose of the assessment.
+
+## 19. Black Box, White Box, and Grey Box Testing
+
+These terms describe how much information about the target is provided to the penetration tester.
+
+| Testing Type | Description |
+|---|---|
+| Black Box | The tester receives little or no internal information about the target before testing. |
+| White Box | The tester is provided with detailed internal information, which may include source code or system documentation. |
+| Grey Box | The tester receives limited information or access, combining aspects of black-box and white-box testing. |
+
+The appropriate approach depends on the assessment objectives and the level of access agreed with the organisation.
+
+## 20. Practical Exercise – ACME Penetration Test
+
+The room includes a practical exercise based on a simulated penetration-testing engagement against ACME's infrastructure. The exercise brings the room's concepts together in a controlled learning environment.
+
+The practical section reinforces the importance of following an organised testing process and working within the authorised engagement.
+
+*Note: This documentation records the practical exercise at a high level; it does not claim specific vulnerabilities, commands, or findings that have not been documented here.*
+
+## 21. Key Learning Outcomes
+
+Through this room, I covered:
+
+- The meaning and purpose of an authorised penetration test.
+- The ethical and legal responsibilities of a penetration tester.
+- The differences between White Hat, Grey Hat, and Black Hat hackers.
+- The purpose and main sections of Rules of Engagement.
+- The stages of a penetration-testing methodology.
+- The purpose of OSSTMM, OWASP, and the NCSC Cyber Assessment Framework.
+- The differences between Black Box, White Box, and Grey Box testing.
+- The role of a practical penetration-testing engagement.
+
+### Conclusion
+
+Pentesting Fundamentals introduced the foundations of ethical penetration testing. It showed that a professional assessment is not simply about finding vulnerabilities; it also requires permission, a clearly defined scope, suitable methodology, and responsible reporting. These concepts provide a foundation for progressing to more practical penetration-testing activities.
+
+## 22. Reference
+
+- TryHackMe – Pentesting Fundamentals: https://tryhackme.com/room/pentestingfundamentals
