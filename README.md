@@ -7,7 +7,7 @@ Welcome to my internship portfolio. This repository documents the tasks, practic
 | Folder | Description |
 |---|---|
 | `Week-01/Task-01` | TryHackMe rooms: Security Principles and Pentesting Fundamentals |
-| `Week-01/Task-02` | Reserved for the second assignment |
+| `Week-01/Task-02` | Networking fundamentals: What is Networking? and Introductory Networking |
 | `Week-01/Task-03` | Reserved for the third assignment |
 
 Each task has its own folder and documentation. New weekly folders will be added as the internship progresses.
@@ -26,7 +26,7 @@ Only work that has actually been completed will be marked as complete. No confid
 ## Progress
 
 - [x] Week 01 — Task 01: Security Principles and Pentesting Fundamentals
-- [ ] Week 01 — Task 02: Not started
+- [x] Week 01 — Task 02: Networking Fundamentals
 - [ ] Week 01 — Task 03: Not started
 
 ---
