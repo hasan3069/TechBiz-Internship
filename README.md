@@ -8,7 +8,7 @@ Welcome to my internship portfolio. This repository documents the tasks, practic
 |---|---|
 | `Week-01/Task-01` | TryHackMe rooms: Security Principles and Pentesting Fundamentals |
 | `Week-01/Task-02` | Networking fundamentals: What is Networking? and Introductory Networking |
-| `Week-01/Task-03` | Reserved for the third assignment |
+| `Week-01/Task-03` | Windows Fundamentals 1: Windows GUI, NTFS, user accounts, UAC, and system tools |
 
 Each task has its own folder and documentation. New weekly folders will be added as the internship progresses.
 
@@ -27,7 +27,7 @@ Only work that has actually been completed will be marked as complete. No confid
 
 - [x] Week 01 — Task 01: Security Principles and Pentesting Fundamentals
 - [x] Week 01 — Task 02: Networking Fundamentals
-- [ ] Week 01 — Task 03: Not started
+- [x] Week 01 — Task 03: Windows Fundamentals 1
 
 ---
 
