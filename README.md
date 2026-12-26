@@ -10,6 +10,7 @@ Welcome to my internship portfolio. This repository documents the tasks, practic
 | `Week-01/Task-02` | Networking fundamentals: What is Networking? and Introductory Networking |
 | `Week-01/Task-03` | Windows Fundamentals 1: Windows GUI, NTFS, user accounts, UAC, and system tools |
 | `Week-02/Task-04` | TryHackMe Linux Fundamentals Part 1: Linux terminal, filesystem, searching, and shell operators |
+| `Week-02/Task-05` | TryHackMe topics: Intro to Logs and Investigating Windows |
 
 Each task has its own folder and documentation. New weekly folders will be added as the internship progresses.
 
@@ -30,6 +31,7 @@ Only work that has actually been completed will be marked as complete. No confid
 - [x] Week 01 — Task 02: Networking Fundamentals
 - [x] Week 01 — Task 03: Windows Fundamentals 1
 - [x] Week 02 — Task 04: Linux Fundamentals Part 1
+- [x] Week 02 — Task 05: Intro to Logs and Investigating Windows
 
 ---
 
