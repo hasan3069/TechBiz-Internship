@@ -12,7 +12,7 @@ Welcome to my internship portfolio. This repository documents the tasks, practic
 | `Week-02/Task-04` | TryHackMe Linux Fundamentals Part 1: Linux terminal, filesystem, searching, and shell operators |
 | `Week-02/Task-05` | TryHackMe topics: Intro to Logs and Investigating Windows |
 | `Week-02/Task-06` | SOC log analysis: log types, log-line breakdown, and normal vs suspicious activity |
-| `Week-03/Task-07` | Placeholder for Week 03 Task 07 — documentation to be added |
+| `Week-03/Task-07` | TryHackMe learning: Common Attacks and Vulnerabilities 101 |
 | `Week-03/Task-08` | Placeholder for Week 03 Task 08 — documentation to be added |
 | `Week-03/Task-09` | Placeholder for Week 03 Task 09 — documentation to be added |
 
